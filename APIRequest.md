@@ -26,4 +26,5 @@ All data is presented in JSON format.
 }`
 
 `APIRequest.GET('https://agafonoffcheckers/services/info.json').then(response => console.log(response))`
+
 expected output: `{"name":"Alex", "age": 12}`
