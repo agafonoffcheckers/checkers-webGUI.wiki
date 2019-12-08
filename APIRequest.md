@@ -18,3 +18,12 @@ All data is presented in JSON format.
 - `data` - an [object] which will set into body of `POST` method.
 #### Returns:
 - Promise
+## Example:
+./info.json:
+`{
+"name": "Alex",
+"age": 12
+}`
+
+`APIRequest.GET('https://agafonoffcheckers/services/info.json').then(response => console.log(response))`
+expected output: `{"name":"Alex", "age": 12}`
