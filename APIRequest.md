@@ -2,22 +2,12 @@
 An API for POST and GET requests.
 ### Usage:
 Use `APIRequest` class for `GET` and `POST` methods.
-All data is presented in JSON format.
-#### GET
-`APIRequest.GET(url)`
+All data is presented in `JSON` format.
 
-##### Params:
-- `url` - an url wich will execute request.
-#### Returns:
-- Promise
+### Methods: 
 
-#### POST
-`APIRequest.POST(url, data)`
-#### Params:
-- `url` - an url which will execute request.
-- `data` - an [object] which will set into body of `POST` method.
-#### Returns:
-- Promise
+<table><tr><th>Method</th><th>Params</th><th>Return</th></tr><tr><td>APIRequest.GET(url)</td><td>url {string}<br>(an url wich will execute request)<br></td><td>Promise</td></tr><tr><td>APIRequest.POST(url, data)</td><td>url {string}<br>(an url which will execute request)<br>data {object}<br>(an object which will set into body of POST method)</td><td>Promise<br></td></tr></table>
+
 ## Example:
 ./info.json:
 `{
