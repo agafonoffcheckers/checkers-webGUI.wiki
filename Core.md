@@ -1,4 +1,3 @@
-# Core
 The core is a system of basic components that will facilitate the GUI development of checkers or something else.
 ## Notation
 * This table includes information about basic components.
