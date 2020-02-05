@@ -1,3 +1,4 @@
 # Welcome to the checkers-webGUI wiki!
+On this page you can get information about our GUI development, also you can get information about component you need.
 
-![](https://sun9-61.userapi.com/c857024/v857024679/66b39/GRNzU14E9fc.jpg)
+![](https://discordemoji.com/assets/emoji/3451_checkers.gif)
