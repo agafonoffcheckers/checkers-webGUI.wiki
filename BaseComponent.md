@@ -5,7 +5,9 @@ This class provides all other basic components with main fields and methods.
 * A class is often used to create some basic component.
 
 `class MyClass extends BaseComponent {
+constructor(props) {
 super(props){...}
+}
 }`
 ### Info:
 #### State: in dev
