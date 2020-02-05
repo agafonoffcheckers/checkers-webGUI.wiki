@@ -1,5 +1,6 @@
 ### Definition:
 This class provides all other basic components with main fields and methods.
+* **Extends**:  none
 ### Usage:
 * A class is often used to create some basic component.
 
